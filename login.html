@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - BeautyTime</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo-container">
+
+            <h1>BEAUTYTIME</h1>
+
+            <p>Login do Sistema</p>
+
+        </div>
+
+    </header>
+
+    <main class="container-principal">
+
+        <section class="cadastro">
+
+            <h2>Entrar</h2>
+
+            <form id="formLogin">
+
+                <div class="campo-grupo">
+
+                    <label>E-mail</label>
+
+                    <input 
+                        type="email"
+                        id="email"
+                        placeholder="seu@email.com"
+                    >
+
+                </div>
+
+                <div class="campo-grupo">
+
+                    <label>Senha</label>
+
+                    <input 
+                        type="password"
+                        id="senha"
+                        placeholder="••••••••"
+                    >
+
+                </div>
+
+                <button type="submit">
+                    Entrar
+                </button>
+
+            </form>
+
+            <div 
+                class="menu-login"
+                id="menuCliente"
+                style="display: none;"
+            >
+
+                <a href="agendamento.html">
+
+                    <button class="botao-menu-login">
+
+                        Agendar Horário
+
+                    </button>
+
+                </a>
+
+                <a href="meus-agendamentos.html">
+
+                    <button class="botao-menu-login">
+
+                        Meus Agendamentos
+
+                    </button>
+
+                </a>
+
+            </div>
+
+            <p style="margin-top: 25px; text-align: center;">
+
+                <a 
+                    href="recuperacao-senha.html"
+                    style="
+                        color: #7a0044;
+                        font-weight: 600;
+                        text-decoration: none;
+                    "
+                >
+
+                    Esqueceu sua senha?
+
+                </a>
+
+            </p>
+
+            <p id="mensagem"></p>
+
+        </section>
+
+    </main>
+
+    <script src="login.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,352 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+
+    background-image: url('images.jpg');
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    background-attachment: fixed;
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+/* HEADER */
+
+header {
+
+    width: 100%;
+
+    background: #4a0029;
+
+    padding: 20px 60px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    min-height: 90px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+}
+
+.logo-container {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+header h1 {
+
+    color: #e8d29d;
+
+    font-size: 42px;
+
+    font-family: 'Cinzel', serif;
+
+    font-weight: 500;
+
+    line-height: 1;
+
+}
+
+header p {
+
+    color: #ffffff;
+
+    font-size: 16px;
+
+    margin-top: 6px;
+
+    font-weight: 300;
+
+    opacity: 0.9;
+
+}
+
+/* MENU */
+
+.menu {
+
+    display: flex;
+
+    gap: 15px;
+
+    align-items: center;
+
+}
+
+.menu a {
+
+    text-decoration: none;
+
+}
+
+.menu button {
+
+    background: #d9c286;
+
+    color: #2d1a10;
+
+    border: none;
+
+    padding: 10px 22px;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: background 0.3s ease;
+
+    white-space: nowrap;
+
+}
+
+.menu button:hover {
+
+    background: #ecdba9;
+
+}
+
+/* CONTAINER */
+
+.container-principal {
+
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 40px 20px;
+
+    width: 100%;
+
+}
+
+/* CARD */
+
+.cadastro {
+
+    width: 450px;
+
+    background: rgba(248, 246, 240, 0.95);
+
+    padding: 50px 45px;
+
+    border-radius: 24px;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+
+    margin: auto;
+
+}
+
+.cadastro h2 {
+
+    text-align: center;
+
+    font-size: 52px;
+
+    color: #4a0029;
+
+    font-family: 'Cinzel', serif;
+
+    font-weight: 500;
+
+    margin-bottom: 35px;
+
+}
+
+.campo-grupo {
+
+    margin-bottom: 25px;
+
+}
+
+.cadastro label {
+
+    color: #bfa353;
+
+    font-size: 16px;
+
+    font-weight: 500;
+
+    display: block;
+
+    margin-bottom: 8px;
+
+}
+
+.cadastro input {
+
+    width: 100%;
+
+    padding: 14px 18px;
+
+    border: 1px solid #ebdcb9;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    font-family: 'Poppins', sans-serif;
+
+    background: #fdfaf3;
+
+    color: #2d1a10;
+
+    transition: all 0.3s ease;
+
+}
+
+.cadastro input:focus {
+
+    outline: none;
+
+    border: 1px solid #9b7a28;
+
+    background: #ffffff;
+
+    box-shadow: 0 0 8px rgba(155, 122, 40, 0.2);
+
+}
+
+/* BOTÃO PRINCIPAL */
+
+.cadastro button[type="submit"] {
+
+    width: 100%;
+
+    padding: 16px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background: linear-gradient(
+        90deg,
+        #610036 0%,
+        #9c0056 50%,
+        #610036 100%
+    );
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    font-family: 'Poppins', sans-serif;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+    box-shadow: 0 10px 25px rgba(97, 0, 54, 0.35);
+
+    margin-top: 10px;
+
+}
+
+.cadastro button[type="submit"]:hover {
+
+    transform: translateY(-1px);
+
+    box-shadow: 0 12px 30px rgba(97, 0, 54, 0.45);
+
+    filter: brightness(1.1);
+
+}
+
+/* BOTÕES ABAIXO DO LOGIN */
+
+.menu-login {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    margin-top: 25px;
+
+}
+
+.botao-menu-login {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background: #d9c286;
+
+    color: #2d1a10;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.botao-menu-login:hover {
+
+    background: #ecdba9;
+
+    transform: scale(1.02);
+
+}
+
+/* MENSAGENS */
+
+#mensagem {
+
+    text-align: center;
+
+    margin-top: 20px;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recuperar Senha - BeautyTime</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>BeautyTime</h1>
+
+        <p>Recuperação de Senha</p>
+
+    </header>
+
+    <main>
+
+        <section class="cadastro">
+
+            <h2>Recuperar Senha</h2>
+
+            <form id="formRecuperacao">
+
+                <input
+                    type="email"
+                    id="emailRecuperacao"
+                    placeholder="Digite seu e-mail"
+                >
+
+                <button type="submit">
+                    Recuperar Senha
+                </button>
+
+            </form>
+
+            <p id="mensagemRecuperacao"></p>
+
+        </section>
+
+    </main>
+
+    <script>
+
+        const formulario =
+            document.getElementById('formRecuperacao');
+
+        const mensagem =
+            document.getElementById('mensagemRecuperacao');
+
+        formulario.addEventListener('submit', function(event) {
+
+            event.preventDefault();
+
+            const email =
+                document.getElementById('emailRecuperacao').value;
+
+            if(email === '') {
+
+                mensagem.style.color = 'red';
+
+                mensagem.textContent =
+                    'Digite um e-mail!';
+
+                return;
+
+            }
+
+            mensagem.style.color = 'green';
+
+            mensagem.textContent =
+                'Link de recuperação enviado para o e-mail informado!';
+
+        });
+
+    </script>
+
+</body>
+
+</html>

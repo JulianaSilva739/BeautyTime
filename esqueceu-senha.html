@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recuperação de Senha</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>BeautyTime</h1>
+
+        <p>Recuperação de Senha</p>
+
+    </header>
+
+    <main>
+
+        <section class="cadastro">
+
+            <h2>Escolha uma opção</h2>
+
+            <br>
+
+            <button onclick="mostrarEmail()">
+                Recuperar por E-mail
+            </button>
+
+            <br><br>
+
+            <button onclick="mostrarSMS()">
+                Recuperar por SMS
+            </button>
+
+            <br><br>
+
+            <div id="areaCodigo" style="display: none;">
+
+                <input
+                    type="text"
+                    id="codigo"
+                    placeholder="Digite o código recebido"
+                >
+
+                <br><br>
+
+                <button onclick="verificarCodigo()">
+                    Confirmar Código
+                </button>
+
+            </div>
+
+            <p id="mensagem"></p>
+
+        </section>
+
+    </main>
+
+    <script>
+
+        const mensagem =
+            document.getElementById('mensagem');
+
+        const areaCodigo =
+            document.getElementById('areaCodigo');
+
+        function mostrarEmail() {
+
+            mensagem.style.color = 'green';
+
+            mensagem.textContent =
+                'Código enviado para o e-mail cadastrado!';
+
+            areaCodigo.style.display = 'block';
+
+        }
+
+        function mostrarSMS() {
+
+            mensagem.style.color = 'green';
+
+            mensagem.textContent =
+                'Código enviado por SMS!';
+
+            areaCodigo.style.display = 'block';
+
+        }
+
+        function verificarCodigo() {
+
+            const codigo =
+                document.getElementById('codigo').value;
+
+            if(codigo === '') {
+
+                mensagem.style.color = 'red';
+
+                mensagem.textContent =
+                    'Digite o código recebido!';
+
+                return;
+
+            }
+
+            mensagem.style.color = 'green';
+
+            mensagem.textContent =
+                'Código validado com sucesso!';
+
+        }
+
+    </script>
+
+</body>
+
+</html>

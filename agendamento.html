@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento - BeautyTime</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>BeautyTime</h1>
+
+        <p>Agendamento de Horários</p>
+
+    </header>
+
+    <main>
+
+        <section class="cadastro">
+
+            <h2>Novo Agendamento</h2>
+
+            <form id="formAgendamento">
+
+                <select id="servico">
+
+                    <option>Selecione um Serviço</option>
+
+                    <option>Corte de Cabelo</option>
+
+                    <option>Manicure</option>
+
+                    <option>Maquiagem</option>
+
+                    <option>Escova</option>
+
+                </select>
+
+                <input 
+                    type="date"
+                    id="data"
+                >
+
+                <input 
+                    type="time"
+                    id="horario"
+                >
+
+                <button type="submit">
+                    Agendar
+                </button>
+
+            </form>
+
+            <p id="mensagem"></p>
+
+        </section>
+
+    </main>
+
+    <script src="agendamento.js"></script>
+
+</body>
+
+</html>
